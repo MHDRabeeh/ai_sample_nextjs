@@ -2,6 +2,9 @@ import {streamText} from "ai"
 import { openai } from "@ai-sdk/openai";
 import { NextResponse } from "next/server";
 
+
+
+
 export async function POST(request: Request) {
     try {
         const {prompt} = await request.json();
